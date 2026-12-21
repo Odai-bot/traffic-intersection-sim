@@ -1,5 +1,7 @@
 # Traffic Intersection Simulator
 
+![tests](https://github.com/Odai-bot/traffic-intersection-sim/actions/workflows/tests.yml/badge.svg)
+
 A small Python project that simulates a 4-way signalized intersection and compares two
 traffic-light strategies:
 
