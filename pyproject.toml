@@ -1,0 +1,10 @@
+[project]
+name = "intersection-sim"
+version = "0.1.0"
+description = "Traffic intersection simulator comparing fixed-time and adaptive signal control, with a FastAPI service."
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
